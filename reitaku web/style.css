@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+}
+
+/* ヘッダー */
+.header {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ナビ */
+.nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  background: #111;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+/* ヒーロー（スライド含む） */
+.hero {
+  position: relative;
+  height: 500px;
+}
+
+/* スライダー */
+.slider {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  opacity: 0;
+  transition: 1.5s;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* タイトル（中央） */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-size: 40px;
+
+  background: rgba(0,0,0,0.3);
+}
+
+/* ===== 日程ボックス ===== */
+.schedule-box {
+  position: absolute;
+  bottom: -50px; /* 少し下にはみ出す */
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+
+  background: rgba(255,255,255,0.95);
+  padding: 25px 60px;
+  border-radius: 15px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* 各日 */
+.day {
+  text-align: center;
+  margin: 0 20px;
+}
+
+.day h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.date {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.time {
+  font-size: 14px;
+  color: gray;
+}
+
+/* 区切り線 */
+.divider {
+  width: 1px;
+  height: 50px;
+  background: #ccc;
+}
+
+/* 挨拶 */
+.greeting {
+  text-align: center;
+  padding: 120px 20px 80px; /* 上に余白追加（カード分） */
+}
+
+/* フッター */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+/* フェード */
+.fade {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+}
+
+.nav-item p {
+  color: white;
+  font-size: 12px;
+  margin: 0;
+}
+body {
+  padding-bottom: 60px;
+}
+
+.rules {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.rule-list {
+  list-style: none;
+  padding: 0;
+}
+
+.rule-list li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+.rule-list li::before {
+  content: "● ";
+}
+.greeting img {
+  width: 80%;
+  max-width: 500px;
+  margin: 20px 0;
+}
